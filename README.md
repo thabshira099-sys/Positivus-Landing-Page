@@ -9,31 +9,34 @@ The website features a clean layout, attractive illustrations, responsive sectio
 ## Website Preview
 
 ### Home Page
-<img width="1482" height="675" alt="Screenshot 2026-12-31 160424" src="https://github.com/user-attachments/assets/10df0ceb-73fc-4bf1-9b25-976ae9081777" />
-
+<img width="611" height="296" alt="Screenshot 2026-12-31 161641" src="https://github.com/user-attachments/assets/faa6419b-65a8-4694-bd08-bc9a30808a3a" />
 
 ### Services Section
-<img width="742" height="901" alt="Screenshot 2026-12-31 161302" src="https://github.com/user-attachments/assets/d1200777-d75d-4286-9a11-f92ffc5cd5b6" />
+<img width="612" height="787" alt="Screenshot 2026-12-31 161657" src="https://github.com/user-attachments/assets/5fd4b7af-33af-490a-bbc8-ca0412c092cd" />
 
 
 ### Case Studies
-<img width="732" height="265" alt="Screenshot 2026-12-31 160836" src="https://github.com/user-attachments/assets/f4a49efa-4a0c-4072-8e15-2b3c269fd43c" />
+<img width="585" height="186" alt="Screenshot 2026-12-31 161717" src="https://github.com/user-attachments/assets/ab0dd4cc-e92a-40c4-bdd2-845fbdd326ad" />
 
 
 ### Working Process
-<img width="917" height="707" alt="Screenshot 2026-12-31 160936" src="https://github.com/user-attachments/assets/9f73b17c-b688-4251-bdb3-a771d24c884a" />
+<img width="588" height="446" alt="Screenshot 2026-12-31 161725" src="https://github.com/user-attachments/assets/2894916f-472a-4238-b224-ae86b4bc3e3b" />
+
 
 
 ### Team Section
-<img width="1057" height="637" alt="Screenshot 2026-12-31 160637" src="https://github.com/user-attachments/assets/5760a9f0-4503-40ce-bf90-2c4b5cca7eff" />
+<img width="591" height="391" alt="Screenshot 2026-12-31 161732" src="https://github.com/user-attachments/assets/e23021b9-eef1-45b7-ad5e-3cba31319b8f" />
+
 
 
 ### Testimonials
-<img width="1285" height="577" alt="Screenshot 2026-12-31 160653" src="https://github.com/user-attachments/assets/b0d31df3-cfdc-4d05-aa74-0ddb56b92535" />
+<img width="607" height="257" alt="Screenshot 2026-12-31 161742" src="https://github.com/user-attachments/assets/40cd987b-db55-4b11-bd12-81f40446cbef" />
+
 
 
 ### Contact Section
-<img width="732" height="657" alt="Screenshot 2026-12-31 161400" src="https://github.com/user-attachments/assets/068f8740-83b3-4821-b7d2-e4a44c5159f7" />
+<img width="602" height="548" alt="Screenshot 2026-12-31 161749" src="https://github.com/user-attachments/assets/13bd7db9-0180-4723-b06e-9904d6e311d3" />
+
 
 
 

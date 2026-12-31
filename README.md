@@ -13,7 +13,8 @@ The website features a clean layout, attractive illustrations, responsive sectio
 
 
 ### Services Section
-<img width="667" height="777" alt="Screenshot 2026-12-31 160508" src="https://github.com/user-attachments/assets/ef17802e-006f-4cdd-8f3c-5de444f307d2" />
+<img width="742" height="901" alt="Screenshot 2026-12-31 161302" src="https://github.com/user-attachments/assets/d1200777-d75d-4286-9a11-f92ffc5cd5b6" />
+
 
 ### Case Studies
 <img width="732" height="265" alt="Screenshot 2026-12-31 160836" src="https://github.com/user-attachments/assets/f4a49efa-4a0c-4072-8e15-2b3c269fd43c" />
@@ -32,7 +33,8 @@ The website features a clean layout, attractive illustrations, responsive sectio
 
 
 ### Contact Section
-<img width="602" height="547" alt="Screenshot 2026-12-31 160550" src="https://github.com/user-attachments/assets/071455c7-23f4-44e8-b142-301a621661ea" />
+<img width="732" height="657" alt="Screenshot 2026-12-31 161400" src="https://github.com/user-attachments/assets/068f8740-83b3-4821-b7d2-e4a44c5159f7" />
+
 
 
 ## Features

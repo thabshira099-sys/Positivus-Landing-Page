@@ -37,7 +37,17 @@ The website features a clean layout, attractive illustrations, responsive sectio
 ### Contact Section
 <img width="602" height="548" alt="Screenshot 2026-12-31 161749" src="https://github.com/user-attachments/assets/13bd7db9-0180-4723-b06e-9904d6e311d3" />
 
+## Design Reference
 
+This website was developed based on the Positivus Landing Page design available in Figma Community.
+
+- **Original Figma Design:**https://www.figma.com/design/mrByXT7KysW4qPHiHRuofg/Positivus-Landing-Page-Design--Community-?node-id=403-333&p=f&t=gUt0rL6r4Lakpykg-0
+- **Designer:** Olga Averchenko
+
+## Technologies Used
+- HTML5
+- Tailwind CSS
+- CSS3
 
 
 ## Features
@@ -62,7 +72,7 @@ The website features a clean layout, attractive illustrations, responsive sectio
 
 ## Project Structure
 
-```text
+
 Positivus/
 │
 ├── mywebsite.html
@@ -80,8 +90,6 @@ Positivus/
         ├── netflix.png
         ├── zoom.png
         └── Other image assets
-```
-
 ## How to Run the Project
 
 1. Clone the repository.

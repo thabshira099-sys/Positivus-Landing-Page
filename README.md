@@ -104,7 +104,7 @@ Positivus/
 
 ## Live Demo
 
-[View Positivus Website](YOUR_LIVE_DEMO_URL)
+[View Positivus Website](https://thabshira099-sys.github.io/tailwindfigma/)
 
 ## Project Goal
 
